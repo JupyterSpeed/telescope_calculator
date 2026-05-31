@@ -18,6 +18,6 @@ magnification = telescope_fl / eyepiece_fl
 focal_ratio = telescope_fl / aperture
 
 # 3. Print the results using f-strings for exact formatting
-print("\nObservational Parameters")
+print("\nObservational Parameters:")
 print(f"Telescope Magnification: {magnification}x")
 print(f"Focal Ratio: f/{focal_ratio}")
